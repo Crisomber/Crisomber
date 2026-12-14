@@ -65,5 +65,12 @@
 ---
 
 <p align="center">
+  <img src="coding-cat.webp" alt="Mi setup de código (ideal)" width="380" /><br/>
+  <i>Así me imagino mi setup cuando no estoy debuggeando 😹</i>
+</p>
+
+---
+
+<p align="center">
   <i>Gracias por pasarte por mi perfil ⭐</i>
 </p>
