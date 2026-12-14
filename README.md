@@ -16,12 +16,26 @@
 
 ### 🚀 Sobre mí
 
+<table>
+<tr>
+<td valign="top">
+
 👋 Soy un desarrollador entusiasta con un fuerte enfoque en **Java**. Me apasiona crear aplicaciones sólidas, eficientes y bien estructuradas, y disfruto resolver problemas reales con código limpio.
 
 - 🧠 Aprendiendo y mejorando constantemente en desarrollo backend y bases de datos.
 - 🛠️ Me gusta construir proyectos de principio a fin: desde la lógica hasta la interfaz.
 - 📚 Actualmente profundizando en SQL, estructuras de datos y buenas prácticas de programación.
 - 💬 Puedes escribirme en español o inglés.
+
+</td>
+<td width="420" align="center">
+
+<img src="coding-cat-rounded.png" alt="Mi setup de código (ideal)" width="380" /><br/>
+<sub><i>No soy el gato, por si preguntan 😹</i></sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -60,13 +74,6 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Crisomber&theme=tokyonight&hide_border=true" alt="streak stats"/>
-</p>
-
----
-
-<p align="center">
-  <img src="coding-cat.webp" alt="Mi setup de código (ideal)" width="380" /><br/>
-  <i>Así me imagino mi setup cuando no estoy debuggeando 😹</i>
 </p>
 
 ---
